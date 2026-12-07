@@ -1,0 +1,14 @@
+{
+  "name": "cardorbit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CardOrbit Pokémon card shop and album with TCGplayer, Cardmarket, PriceCharting and PSA prices",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "catalog": "node scripts/build-catalog.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

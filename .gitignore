@@ -1,0 +1,16 @@
+.env
+node_modules/
+.DS_Store
+
+# Social media content (videos, posts, portfolio kit)
+social/
+*.mov
+*.mp4
+
+# Reference product photos not used by the site
+252737_in_600x600.jpg
+252738_in_1000x1000.jpg
+images.jpeg
+poncho shiny rayquaza.jpeg
+sv035-ultra-premium-collection-169-en.png
+sv8pt5-super-premium-collection-169-en.png
